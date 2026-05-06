@@ -9,6 +9,12 @@
         server: my-docker
         container: dnd-resources 
 
+    - Bday Reminder:
+        href: http://192.168.18.23:8000
+        description: Birthday Reminders
+        server: my-docker
+        container: bday-reminder-bday-reminder-1 
+ 
 # - My Second Group:
 #    - My Second Service:
 #        href: http://localhost/
